@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+}
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    filter: brightness(40%);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    margin: 0 15px;
+    color: cyan;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+    transition: 0.3s;
+}
+
+.logo {
+    width: 100px;
+}
+
+.search-section input {
+    padding: 10px;
+    width: 40%;
+}
+
+.search-section button {
+    padding: 12px;
+    margin-left: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.item {
+    padding: 10px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    text-align: center;
+    animation: fadeIn 1.5s;
+}
+
+table {
+    width: 80%;
+    background: rgba(255,255,255,0.2);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
